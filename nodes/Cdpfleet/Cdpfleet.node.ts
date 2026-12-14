@@ -162,6 +162,7 @@ export class Cdpfleet implements INodeType {
 					{ name: 'PNG', value: 'png' },
 				],
 				default: 'png',
+				required: true,
 			},
 			{
 				displayName: 'Full Page',
@@ -169,6 +170,7 @@ export class Cdpfleet implements INodeType {
 				type: 'boolean',
 				displayOptions: { show: { operation: ['screenshot'] } },
 				default: false,
+				required: true,
 				description: 'Whether to capture the whole page instead of the visible part',
 			},
 			{
@@ -181,6 +183,7 @@ export class Cdpfleet implements INodeType {
 					{ name: 'Letter', value: 'Letter' },
 				],
 				default: 'A4',
+				required: true,
 			},
 			{
 				displayName: 'Put Output File in Field',
@@ -230,6 +233,7 @@ export class Cdpfleet implements INodeType {
 					},
 				],
 				default: 'page-health',
+				required: true,
 			},
 			{
 				displayName: 'Limit',

@@ -60,6 +60,7 @@ export class CdpfleetTrigger implements INodeType {
 					{ name: 'Week', value: '1w' },
 				],
 				default: '1h',
+				required: true,
 				description: 'How often to load the page. Each check uses browser time on your plan.',
 			},
 			{

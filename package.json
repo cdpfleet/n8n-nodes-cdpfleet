@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-cdpfleet",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "n8n community node for cdpfleet: read, screenshot and check web pages in real browsers, and start workflows when a page changes",
 	"license": "MIT",
 	"homepage": "https://cdpfleet.com/docs/functions",
